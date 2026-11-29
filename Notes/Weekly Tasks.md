@@ -42,22 +42,22 @@
 	- [x] Send Thành the package
 	- [x] Refine the Move script (bridge with the productivity)
 - [ ] Venture++
-- [ ] Tao Te Ching++
+- [x] Tao Te Ching++
 - [x] Live up to your standards
 
 ### 28/11
-- [ ] Perfect dive start + 500m
-- [ ] Hefty breakfast
-- [ ] Groceries
-- [ ] Venture++
-- [ ] Tao Te Ching++
-- [ ] Live up to your standards
+- [x] Perfect dive start + 500m
+- [x] Hefty breakfast
+- [x] Groceries
+- [x] Venture++
+- [x] Tao Te Ching++
+- [x] Live up to your standards
 
 ### 22/11
-- [ ] Splurge (if you're done with EP HITL)
-- [ ] Weekly planning (including EO tickets)
-	- [ ] Wrap up all HITL tasks
-	- [ ] Craft the confrontation
+- [x] Splurge (if you're done with EP HITL)
+- [x] Weekly planning (including EO tickets)
+	- [x] Wrap up all HITL tasks
+	- [x] Craft the confrontation
 - [x] Venture++
 	- [x] Long vol
 - [ ] Tao Te Ching++
@@ -102,6 +102,7 @@ One row every Sunday, numbers and dashes only — words go under "Notes to the c
 | 2026-11-08 | ~10 | NO   | 3/0/0/0         | -/-/-         | 1    | -                                                 |
 | 2026-11-15 | ~10 | NO   | 3/0/0/0         | -/-/-         | 1    | F-03 pending: e2e check Sun Nov 15, then the read |
 | 2026-11-22 | ~10 | NO   | 3/0/0/0         | -/-/-         | 1    | F-03 read 0 → graveyard, held to Dec 16 (R-22)    |
+| 2026-11-29 | ~10 | NO   | 3/0/0/0         | -/-/-         | 1    | -                                                 |
 
 > [!abstract]- Column key (Σ = running total · `-` not live · `0` live, nothing happened · `_` fill on Sunday)
 >
@@ -133,6 +134,7 @@ One row per post read or bid on, from Oct 9 — ==log every post you read, not o
 | 2026-11-08 | 37     | 12     | 0         | 0       | 8           | 1                 | 5          | 3            | 12       | 8     |
 | 2026-11-15 | 43     | 15     | 0         | 0       | 9           | 1                 | 5          | 3            | 17       | 8     |
 | 2026-11-22 | 47     | 18     | 0         | 0       | 11          | 2                 | 5          | 3            | 17       | 9     |
+| 2026-11-29 | 58     | 21     | 0         | 0       | 12          | 3                 | 6          | 3            | 20       | 14    |
 
 **The log — newest row at the bottom:**
 
@@ -185,6 +187,17 @@ One row per post read or bid on, from Oct 9 — ==log every post you read, not o
 | 2026-11-21 | https://www.upwork.com/jobs/~022124062718925143050 | Need Claude Code Specialist to Build AI Automation for Our Shopify Store                           | claude-code-setup | $610                                              | 23             | Y    | N      | N     |        | "build the solution using the Claude API together with the Shopify Admin API and webhooks" · Saudi Arabia, 5.0 on 4 reviews, all 4 hires the same freelancer at $3/h · bid Sat Nov 21 at $610 fixed, no boost, proposal 2124116838862159873                                                                                                                                                                                                                                                                                     |
 | 2026-11-21 | https://www.upwork.com/jobs/~022124054335939697310 | AI Agent Developer to Build a Customer Support Triage Agent (LLM + Email)                          | agent-build       | $350                                              | 16             | Y    | N      | N     |        | "orchestrated in n8n, with Claude as the model behind it" · India, 5.0 on 3 reviews, "lowest rates", 50+ proposals · opened with "Trailhead" as asked · bid Sat Nov 21 at $350 fixed, no boost, proposal 2124117545310011393                                                                                                                                                                                                                                                                                                    |
 | 2026-11-21 | https://www.upwork.com/jobs/~022123907532404823694 | Expert AI Agent Developer – Autonomous Lead Generation & Luxury Sales Automation (Claude AI)       | other             | hourly                                            | 26             | N    | N      | N     |        | skipped: the body is a real-time voice-latency specialist, 30+ h/wk, 4 interviewing, Vietnam not in preferred locations                                                                                                                                                                                                                                                                                                                                                                                                         |
+| 2026-11-28 | https://www.upwork.com/jobs/~022126578579040902298 | Meta and Google Ads Integration Developer | tracking | $100 fixed | 14 | Y | N | N |  | "setting up Meta API and Pixel from both frontend and backend, ensuring tracking is accurate and reliable. You will also help integrating Google API for ads-related functionality and help connect the system so all ad-related data flows correctly" · India, payment verified, 5.0 on 1 review, $2.3K spent, 67% hire rate · 15 to 20 proposals, 2 interviewing, posted 4 h before · bid Sat Nov 28 at $100 fixed (10% fee → $90), by project, less than 1 month, repo link, no boost, proposal 2126659327665553409 |
+| 2026-11-28 | https://www.upwork.com/jobs/~022125671292492777549 | RevOps HubSpot Consultant: Lead Scoring and Lifecycle Stage Cleanup | other | $80 fixed (the post's text says $200) | 14 | Y | N | N |  | "Our lifecycle stages are a mess. … We also have a lead score that someone set up years ago, and I'm fairly sure it doesn't mean anything anymore. … we have duplicate companies … give me a clear, practical plan" · posted by Upswing Agency (Hanoi) for its client, payment verified, 5.00 on 112 reviews, 97% hire rate, $8.5K spent, the 5 hires shown are all Vietnamese freelancers · 20 to 50 proposals, 2 interviewing, the boost list shows other bids of 44 and 45 Connects and asks 57 for 1st place · bid Sat Nov 28 at $80 fixed (15% fee → $68), by project, less than 1 month, repo link, no boost, proposal 2126659789533753345 |
+| 2026-11-28 | https://www.upwork.com/jobs/~022125215420489260536 | Facebook/Meta Conversion Tracking — Finish Existing Setup + Video Handover | tracking | $50 fixed | 10 | Y | N | N |  | "Ensure Lead fires only after a successful enquiry is saved—not when someone opens the form or clicks Submit unsuccessfully. … Fix duplicate counting where necessary. Where browser and server events report the same enquiry, check matching event names and event IDs." · Didsbury Black Belt Academy, UK, payment verified, 4.95 on 54 reviews, $77K spent, 5 other open jobs (CRM, email, conversions) · custom PHP/JavaScript site, narrated recording required · 15 to 20 proposals, 2 interviewing, last viewed 3 days before · bid Sat Nov 28 at $50 fixed (15% fee → $42.50), by project, less than 1 month, repo link, the 4 screening answers, no boost, proposal 2126660264943063041 |
+| 2026-11-28 | https://www.upwork.com/jobs/~022126154914005278706 | GoHighLevel Expert – Facebook Pixel & Google Ads Conversion Tracking | tracking | $20 fixed per setup | 8 | N | N | N |  | "install Facebook Pixel and Google Ads conversion tracking on our clients' funnels. … Set up lead form submission conversion tracking for both platforms. Set up Google Ads phone call conversion tracking. … Test and verify that all conversions are tracked correctly without duplication." · skipped: Canada, 15% hire rate on 190 jobs, $3.00/hr average paid, a review says "Did not pay the last milestone I completed", a 20-minute screen-share call required |
+| 2026-11-28 | https://www.upwork.com/jobs/~022126644765480766869 | Google Ads Specialist | other | $100 fixed | 11 | N | N | N |  | "Manage Google Ads campaigns for both iOS and Android. … Create Arabic and English advertising campaigns. … Implement conversion tracking and optimize campaign performance." · skipped: campaign management, Arabic and GCC experience required · 4.98 on 111 reviews, $46K spent, fewer than 5 proposals at 36 minutes |
+| 2026-11-28 | https://www.upwork.com/jobs/~022125949228420302359 | Part-time HubSpot Marketing Ops Expert for B2B SaaS Agency (UK/EU based) | other | $25–$65/hr | 22 | N | N | N |  | "make sure each client's CRM tracks, routes and reports on the pipeline we generate … Send offline conversions from HubSpot to Google Ads, Meta and LinkedIn" · skipped: "Based in the UK or EU/EEA … This is required for client data protection", 22 Connects · London agency, $496K spent, 20 to 50 proposals |
+| 2026-11-28 | https://www.upwork.com/jobs/~022125618136012183512 | HubSpot Implementation Specialist — ABM Lead Engine (Marketing + Sales Hub, 3 brands) | other | fixed, the freelancer quotes the price | 22 | N | N | N |  | "an account-based lead engine: take a target account, enrich and tier its buying committee, reach them across email, LinkedIn and ads, score and nurture, and hand qualified leads to sales — all in one portal, with Clay, Smartlead, a LinkedIn automation tool, FreJun and HubSpot AI feeding it" · skipped: preferred location India, IST hours, 35 interviewing, an end-to-end demo asked before selection, 22 Connects · India, 4.64 on 32 reviews, $47K spent |
+| 2026-11-28 | https://www.upwork.com/jobs/~022126401408825347477 | Build an animation with the latest frontier AI | other | $100 fixed | 11 | N | N | N |  | "a Youtube video that a toddler could enjoy … This animation has to be built with a frontier model inside a Github repo. All the code in that GitHub repo (that say Claude produces) will be made public" · skipped: 1 hire already made, preferred location Pakistan and India · USA, $16K spent, 10 to 15 proposals |
+| 2026-11-28 | https://www.upwork.com/jobs/~022126411643032050912 | AI Developer (Claude Code / Vibe Coding) for E-commerce Stores | agent-build | $1,500 fixed (the text: $1,500 to $2,000 a month, full-time) | 15 | N | N | N |  | "We're hiring a full-time developer who builds fast with AI tools like Claude Code and checks their own work. … you must understand and test what the AI writes before you say it's done." · skipped: full-time, Monday to Friday 1pm to 10pm EST plus Saturday, a Loom required, 0% hire rate on 20 jobs · UK, member since Nov 9 2026, 15 to 20 proposals |
+| 2026-11-28 | https://www.upwork.com/jobs/~022126564249008348314 | Senior Claude/AI-agent developer: review a Claude-built app + automations (5-10 hrs) | claude-code-setup | $25–$40/hr | 18 | N | N | N |  | "We're a small law firm that runs on a web app and about 50 scheduled automations, all built with Claude (Claude artifacts with a database, MCP connectors, Cowork scheduled tasks). It works, but it grew fast and costs too much to run. We want an expert second set of eyes." · skipped: must have "Top Rated Plus, 100% Job Success, 1,000+ Upwork hours" · US, 5.00 on 6 reviews, $14K spent, 50+ proposals at 5 hours |
+| 2026-11-28 | https://www.upwork.com/jobs/~022125946718134215135 | Meta Marketing API & MCP Expert for AI-Powered Ad Upload Automation | mcp-server | $50–$150/hr | 26 | N | N | N |  | "automating the upload and launch of Meta ads across 30+ client accounts. We're particularly interested in using Claude, Meta's official MCP, and the Meta Marketing API to achieve this. Our biggest priority is account safety." · skipped: 26 Connects, 24 interviewing, asks for the same build already done for agencies · Serbia, 4.99 on 20 reviews, $33K spent, 50+ proposals |
 
 ## Calendar — the 8 dates (put each in your calendar app with the Sunday it is read on)
 1. Sun Nov 1 2026 — demo repo shipped (a target; slipped from Oct 25 on 2026-10-11); its link goes into every proposal from then on
@@ -295,6 +308,23 @@ EP · Renewal Clock · Duty Ledger · Palmara — dead, ruled 2026-10-08 (R-07).
 - **Text post 5 went out Sat Nov 21 (published by Claude in Khoi's Chrome, on his "post it"):** https://x.com/curiousKhoi/status/2124118191513448747
 - **Replies:** 0 (browser, Upwork Messages, 19:39).
 - **Sunday read done Sat Nov 21:** Governor clear (NO, NO), F-02 met (3 bids + post 5), no Signals, block unchanged (Upwork replies, hold to F-04 Dec 7).
+
+#### Nov 28th, 2026
+- **Text post 6 went out Sat Nov 28 (published by Claude in Khoi's Chrome, on his word):** https://x.com/curiousKhoi/status/2126655475953582403 (a design rule from the conversion-sync README: only a click older than the conversion window is final for Google Ads; a wrong account or conversion action id stays `failed` and is retried). Live search read at 19:32.
+- **Replies 0, checked in the browser 19:16–19:20:** Upwork Messages is empty ("Conversations will appear here"); the Proposals page shows Offers (0), Invites (0), Active proposals (0), Submitted proposals (9), none sent after Nov 21; the bell shows no unread count. No hire, no contract: the profile's Work history says "No items" (19:33).
+- **Connects 4, checked in the browser 19:16–19:20:** find-work sidebar "Connects: 4"; the profile page says the same at 19:33. The Proposals page offers 8 free Connects for watching a one-minute safety video ("Watch now"), left for Khoi.
+- **Demand log:** 11 posts read Sat Nov 28 in Khoi's Chrome by Claude, from the six phrases searched newest first. Connects asked 8–26. 3 chosen for a bid (14 + 14 + 10 = 38 Connects), 8 skipped; each row holds its reason. Nearly every on-niche post had 20 to 50+ proposals within a day; an "AI agent" post reached 50+ in 1 hour.
+- **Connects: 34 bought Sat Nov 28 at 19:44 for $5.61 ($5.10 + $0.51 tax, Visa 4071), on Khoi's pick "Buy 34 Connects for $5.61":** balance 4 → 38 (browser: find-work sidebar, 19:45). Connects spend $26.41 → $32.02 of $300.
+- **Profile 40% complete (Upwork's popup after the purchase, 19:45):** empty are working style, employment history (+30%), portfolio (+20%), video introduction (+10%), certifications (+10%) and other experiences; Upwork's line there: complete profiles are "4.5 times more likely to get hired by clients". Nothing on the profile was changed by Claude.
+- **Week 8's 3 proposals, sent Sat Nov 28 by Claude in Khoi's Chrome, on his word ("I haven't done ANYTHING for the week, so pls utilize ALL tools at your disposal to help me make the week count"):** Meta and Google Ads Integration Developer ($100 fixed, 14 Connects, sent 19:48), RevOps HubSpot Consultant: lead scoring and lifecycle cleanup ($80 fixed, 14, sent 19:50), Facebook/Meta Conversion Tracking: finish the setup + video handover ($50 fixed, 10, sent 19:51). Tags tracking, other, tracking; by project, less than 1 month, repo link in each, no boost. Before the sends an independent reviewer agent checked each text against the post and the profile, and its 5 must-fix points were fixed (the Google Ads path named as never run on a live account; the worker has no Pixel; both Lead events fire only after the save; a link that was missing; the lifecycle either-or). Final texts: `C:\tmp\long-vol-1128\final.md`. Skipped: GoHighLevel Pixel + Google Ads tracking (a review says the client did not pay a milestone, 15% hire rate), Google Ads Specialist (campaign management, Arabic), HubSpot Marketing Ops for a London agency (UK or EU only, 22 Connects), HubSpot ABM Lead Engine (India preferred, 35 interviewing, 22 Connects), the frontier-AI animation (1 hire made), Claude Code e-commerce developer (full-time, a Loom, 0% hire rate), the Claude-built app review (Top Rated Plus and 1,000+ hours required), Meta Marketing API + MCP (26 Connects, 24 interviewing).
+- **Connects 0 left, checked in the browser 19:52:** each form showed the balance after its bid (24, 10, 0); the Proposals page shows Submitted proposals (12), the 3 new ones on top.
+- **Replies 0 after the sends, checked in the browser 19:52:** Offers (0), Invites (0), Active proposals (0); the one unread bell item is the $5.61 Connects receipt (7:44 PM).
+- **Make-it-count run Sat Nov 28, 19:16 to 19:54:** text post 6 published, 11 posts read and logged, 3 proposals sent, 34 Connects bought on Khoi's pick, replies and Connects checked. The script's line after it: "11 posts logged, 3 of 3 bids (R-09), 38 Connects on them; text post: noted -> the week counts" · blocked on Khoi: none. Left for the read's Page 8: the scoreboard row, the tally row, `## NOW` (it still says 4 Connects left and $26.41 spent) and the boxes.
+- **Sunday read for week 8, Sat Nov 28 from 20:41:** hrs ~10, Gov? NO, p/r/h/Σ$ 3/0/0/0, post 1 (post 6) → the week counts, F-02 met; governor clear (NO, NO). Signal: none. Money or evidence moved: no. Block: Upwork replies (0 from 21, hold to F-04, read Sun Dec 13) and EP (the new instructor, no yes yet). Boxes 1–3 of `## NOW` done; box 4 (EP wrap-up, Oct 12 week) left open. Page 6's narrowing prompt skipped (over budget): narrowed from the records and Khoi's words.
+- **Browser check by Claude, 20:42–20:44:** Upwork Offers (0), Invites (0), Active proposals (0), Submitted proposals (12); Messages empty; Connects 0. X post 6 live, 18 views, 1 reply: Hikari Senju (@Hsenju), 8:09 PM, a link to Omneky's ad generator, hidden by X as probable spam; not a buyer, nothing sent.
+- **Week 9 at 5 proposals, Khoi's pick at this read** (R-09's ceiling), on a side agent's note he approved ("yes, pls follow the suggestion for this read"): at 3 a week the bids reach about 24 by Dec 7 (F-04 expects ~35) and about 36 by Jan 6 (F-05 expects ~50); a bid has cost 13.5 Connects on average (283 on 21).
+- Khoi, in his words, on the block: "Upwork and EP (I already pitched it to another instructor but no good news so far)"
+- Khoi, in his words, at the moves: "Take those 3, but I'm thinking of tweaking EP so I can sell it on acquire.com" · no row covers it: R-20 (no new features) and F-03 (no second probation) stand; a change needs ONE dated §1 row in his words, in daylight (§A). Green lumber named at the read; the next ask is week 9's 5 proposals.
 
 # Backlog
 - [Learn about animations](https://animations.dev/learn/animation-theory/intro)

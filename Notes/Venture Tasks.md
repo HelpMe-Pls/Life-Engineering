@@ -2,18 +2,18 @@
 > The MOVES file beneath [[This is it]] (the LAW) and [[Weekly Tasks]] `# Venture` (the SCHEDULE). `## NOW` is embedded there.
 
 ## NOW
-**Sun Nov 22 2026 · P1 Stranger dollar · week 8 of 13 running: Mon Nov 23 → Sun Nov 29**
-**Next gate:** Mon Dec 7 (F-04) in 15 days — ≥1 reply from ≤35 proposals. Have: 0 replies from 18.
-**Also ticking:** Wed Jan 6 (F-05, 45 d) a stranger's money in ACB · Wed Dec 16 Stream expires (EP pitch window ends).
-**Score Σ:** p 18 · r 0 · h 0 · $0 · posts 5 · Connects spent $26.41 of $300 (75 free + 160 bought, 4 left) · profile live · Stream $5 (one-month exception, R-22).
-**Signal:** F-03 read 0 → graveyard, held to Dec 16 for the instructor pitch (R-22).
-**Blocked on:** Upwork replies, 0 from 18 — hold until F-04 Dec 7; no follow-ups (R-21), keep 3–5/wk (R-09).
+**Sun Nov 29 2026 · P1 Stranger dollar · week 8 of 13 closed today · the coming week = week 9: Mon Nov 30 → Sun Dec 6**
+**Next gate:** Mon Dec 7 (F-04) in 8 days — ≥1 reply from ≤35 proposals. Have: 0 replies from 21.
+**Also ticking:** Wed Dec 16 Stream expires (the EP pitch window ends, R-22, 17 d) · Wed Jan 6 (F-05, 38 d) a stranger's money in ACB.
+**Score Σ:** p 21 · r 0 · h 0 · $0 · posts 6 · Connects spent $32.02 of $300 (194 bought; 283 used on 21 bids; 0 left) · profile live · Stream $5 (one-month exception, R-22).
+**Signal:** none this week. EP: F-03 read 0 → graveyard, held to Dec 16 for the instructor pitch (R-22).
+**Blocked on:** Upwork replies, 0 from 21 — hold until F-04 (Mon Dec 7, read Sun Dec 13); no follow-ups (R-21); week 9 at 5 bids (R-09). EP: the new instructor was pitched, no yes yet — no chasing, ≤2 h/wk (R-20); selling EP on acquire.com is covered by no row (a dated §1 row first, §A).
 **Governor:** NO, NO → clear.
 
 ### Next 3 moves
-1. [ ] **Mon Nov 23 → Sun Nov 29:** week 8's 3 proposals + 1 post, 20:00–22:00; buy Connects first, 4 left (R-09, R-16).
-2. [ ] **Before Wed Dec 16:** pitch EP to one new instructor with the EP repo `docs/onboarding/instructor.html` (R-22). Stream already cancelled, ends Dec 16 by itself.
-3. [ ] **Sun Nov 29:** the Sunday read for week 8.
+1. [ ] **Mon Nov 30 → Sun Dec 6, 20:00–22:00:** week 9's 5 proposals (Khoi's pick, R-09's ceiling) + 1 post; buy about 70 Connects first, 0 left (R-09, R-16).
+2. [ ] **Until Wed Dec 16:** wait for the new instructor's answer on the EP pitch; no chasing; EP ≤2 h/wk; Stream ends by itself Dec 16 (R-20, R-22).
+3. [ ] **Sun Dec 6:** the Sunday read for week 9; F-04 (Mon Dec 7) is read Sun Dec 13.
 
 ## This week (Mon Oct 12 → Sun Oct 18) — week 2 of 13
 1. [x] 🛠 **Today — one message to the EP instructor, three asks** (R-20): (1) sign up at hocvienksxd.com with his Gmail now — the webhook `500` is expected, not a failure; (2) the 8-clause page ([[EP SaaS]] §5, clause 8 first: whose account, who declares tax) signed before anything goes on sale; (3) how many old students he messages in week 1 + the first-sale date he commits to. ==No signup by Thu Oct 15 → buy no Stream storage; his Friday is his delay.==
