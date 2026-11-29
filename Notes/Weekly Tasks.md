@@ -1,65 +1,59 @@
 # The TODOs
 
-### 23/11
-- [x] EO:
-	- [x] Send the EOVN email & bug report
-	- [x] Send Thành the trigger work
-	- [x] Rehearse the sprint review
-	- [x] Update & send the sprint report
+### 30/11
+- [ ] EO:
+	- [ ] Rehearse the Confrontation
+	- [ ] Old Infant call?
 - [ ] Venture
-- [x] Tao Te Ching++
-- [x] Live up to your standards
+- [ ] Tao Te Ching++
+- [ ] Live up to your standards
 
-### 24/11
-- [x] EO weekly report
-	- [x] Rehearse the sprint review
-	- [x] Update & send the sprint report
-- [x] Venture++
-- [x] Tao Te Ching++
-- [x] Live up to your standards
-
-### 25/11
-- [x] EO sprint review:
-	- [x] Record & summarize the meeting with Opus Max ultra (2hr cap)
-	- [x] Run `/sprint-afk-prep` with Fable Max ultra (4hr cap)
-	- [x] Ping Trọng for confirmation
+### 1/12
+- [ ] EO weekly report
+	- [ ] Tell Thành what he's supposed to do
+	- [ ] Confirm that you're not joining the weekly call
+	- [ ] Old Infant call?
 - [ ] Venture++
-- [x] Tao Te Ching++
-- [x] Live up to your standards
+- [ ] Tao Te Ching++
+- [ ] Live up to your standards
 
-### 26/11
-- [x] EO minimal work:
-	- [x] AFK++
-	- [x] Drain Claude quota (with research)
-	- [x] AIO coaching session 
-	- [x] Send the replies
+### 2/12
+- [ ] EO sprint review
+	- [ ] Old Infant call?
 - [ ] Venture++
-- [x] Tao Te Ching++
-- [x] Live up to your standards
+- [ ] Tao Te Ching++
+- [ ] Live up to your standards
 
-### 27/11
-- [x] EO minimal work Opus Low
-	- [x] Send Thành the package
-	- [x] Refine the Move script (bridge with the productivity)
+### 3/12
+- [ ] EO minimal work:
+	- [ ] AFK++
+	- [ ] Drain Claude quota (with research)
+	- [ ] Send the replies
 - [ ] Venture++
-- [x] Tao Te Ching++
-- [x] Live up to your standards
+- [ ] Tao Te Ching++
+- [ ] Live up to your standards
 
-### 28/11
-- [x] Perfect dive start + 500m
-- [x] Hefty breakfast
-- [x] Groceries
-- [x] Venture++
-- [x] Tao Te Ching++
-- [x] Live up to your standards
+### 4/12
+- [ ] EO minimal work Opus Low
+	- [ ] New work?
+- [ ] Venture++
+- [ ] Tao Te Ching++
+- [ ] Live up to your standards
 
-### 22/11
-- [x] Splurge (if you're done with EP HITL)
-- [x] Weekly planning (including EO tickets)
-	- [x] Wrap up all HITL tasks
-	- [x] Craft the confrontation
-- [x] Venture++
-	- [x] Long vol
+### 5/12
+- [ ] Perfect dive start + 500m
+- [ ] Hefty breakfast
+- [ ] Groceries
+- [ ] Venture++
+- [ ] Tao Te Ching++
+- [ ] Live up to your standards
+
+### 6/12
+- [ ] Splurge (if you're done with EP HITL)
+- [ ] Weekly planning (including EO tickets)
+	- [ ] Wrap up all HITL tasks
+- [ ] Venture++
+	- [ ] Long vol
 - [ ] Tao Te Ching++
 - [ ] Live up to your standards
 
@@ -331,7 +325,7 @@ EP · Renewal Clock · Duty Ledger · Palmara — dead, ruled 2026-10-08 (R-07).
 - [Learn to be an AI Engineer](https://www.aihero.dev/ai-engineer-roadmap)
 - [Learn MCP](https://www.aihero.dev/model-context-protocol-tutorial)
 - [Learn TS](https://www.totaltypescript.com/workshops/typescript-pro-essentials/types-you-don't-control/configuring-the-lib-compiler-option)
-- Financial + grip strength training + dirt bike renting in HCMC research
+- Financial research
 - EO:
   - [ ] `next-steps.md`++
   - [ ] Realtime file list & their notes whenever a new CUD action is committed

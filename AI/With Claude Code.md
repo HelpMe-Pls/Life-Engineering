@@ -77,7 +77,6 @@ Every round trip re-sends the whole context, so context size, round trips and sp
 ````
 
 ## Status line
-
 One line: `project | branch | context used (% of the auto-compact cap) | 7-day quota % | model`.
 - Project: cyan. Branch: bright pink. Separators `|`: dim grey.
 - Context: tokens as `57.8k (29%)`. The % is of the smaller of the model's window and the `autoCompactWindow` in settings.json (the model's own `modelSettings` entry first). Green ≤ 40%, yellow 41–75%, red ≥ 76%, grey when unknown.
