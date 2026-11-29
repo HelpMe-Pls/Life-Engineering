@@ -1,6 +1,6 @@
 ---
 share_link: https://share.note.sx/d05ub14w#OvlbcucIgeHlNr6g24mmAnTMNXGh098earwpYCn7vJg
-share_updated: 2026-11-23T21:55:57+07:00
+share_updated: 2026-11-29T12:05:52+07:00
 ---
 # Protocol: strong & athletic
 
