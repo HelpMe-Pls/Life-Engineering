@@ -28,7 +28,7 @@
 - [ ] EO minimal work:
 	- [ ] AFK++
 	- [ ] Drain Claude quota (with research)
-	- [ ] Send the replies
+	- [ ] New work?
 - [ ] Venture++
 - [ ] Tao Te Ching++
 - [ ] Live up to your standards
