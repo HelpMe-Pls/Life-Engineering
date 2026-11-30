@@ -292,6 +292,8 @@ condemn (v): sentence, convict, to pronounce guilty
 
 expropriate (v): seize, confiscate, requisition, strip, dispossess
 
+usurp (v): seize, take over, overthrow, overtake, depose, supplant
+
 deplore (v): condemn, denounce, censure, decry, abhor, lên án
 
 vituperate (v): lash out at verbally, fulminate against, anathematize, rail against, tear apart, lambaste, excoriate, berate, harangue, revile, insult
@@ -563,6 +565,8 @@ obituary (n): cáo phó
 eulogize (v): praise, extol, glorify (in a funeral) -> eulogy (n)
 
 decimate (v): reduce drastically especially in number, cause great destruction or harm to sth
+
+Internecine (adj): mutually destructive, fratricidal, civil war
 
 pare (v): trim off an outside, excess, or irregular part of
 
@@ -948,6 +952,8 @@ larceny (n): robbery, theft
 
 extricate (v): liberate, untangle, rescue
 
+asunder (v): separate, divide, split, break apart 
+
 sever (n): break up, divorce, dissociate, divide, ramify
 
 ramification {for/of} (n): consequence, result/effect, impact
@@ -1128,6 +1134,8 @@ commensurate {with} (adj): eligible, in a correct and suitable amount compared t
 
 conniving (adj): devious, Machiavellian, calculating, manipulative
 
+Slyly (adv): mischievously, cunningly, craftily, sneakily, deviously, slickly
+
 flunk (v): fail (rớt môn) 
 
 futility (n): meaningless, no effect, achieving nothing
@@ -1237,6 +1245,8 @@ auspicious (adj): promising, favorable, fortunate, encouraging, propitious
 espousal (n): advocacy, endorsement, embracing, backing
 
 fortuitously: fortunately, luckily
+
+omen (n): điềm,  bad/good sign, harbinger, prophecy
 
 repercussion (n): reflection, influence, impact, effect
 

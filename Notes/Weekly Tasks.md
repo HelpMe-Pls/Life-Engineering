@@ -1,12 +1,13 @@
 # The TODOs
 
 ### 30/11
-- [ ] EO:
-	- [ ] Rehearse the Confrontation
-	- [ ] Old Infant call?
+- [x] EO:
+	- [x] Rehearse the Confrontation
+	- [x] Add more tickets
+	- [x] Prep for Thành
 - [ ] Venture
-- [ ] Tao Te Ching++
-- [ ] Live up to your standards
+- [x] Tao Te Ching++
+- [x] Live up to your standards
 
 ### 1/12
 - [ ] EO weekly report
@@ -330,6 +331,5 @@ EP · Renewal Clock · Duty Ledger · Palmara — dead, ruled 2026-10-08 (R-07).
   - [ ] `next-steps.md`++
   - [ ] Realtime file list & their notes whenever a new CUD action is committed
   - [ ] Enable edit, upload (for `admin`) & delete for (for `master_admin`) in `/admin/reviews` & `/admin/meetings`
-  - [ ] Make sure that `Last sign-in` is up-to-date
 - Runbook:
   - [ ] Open the USD account & get your debit card (ACB, at lunch)
