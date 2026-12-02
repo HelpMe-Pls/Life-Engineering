@@ -1,7 +1,7 @@
 # The TODOs
 
 ### 30/11
-- [x] EO:
+- [x] E8:
 	- [x] Rehearse the Confrontation
 	- [x] Add more tickets
 	- [x] Prep for Thành
@@ -10,33 +10,32 @@
 - [x] Live up to your standards
 
 ### 1/12
-- [ ] EO weekly report
-	- [ ] Tell Thành what he's supposed to do
-	- [ ] Confirm that you're not joining the weekly call
-	- [ ] Old Infant call?
+- [x] E8 demo prep
+	- [x] Tell Thành what he's supposed to do
+	- [x] Confirm that you're not joining the weekly call
 - [ ] Venture++
-- [ ] Tao Te Ching++
-- [ ] Live up to your standards
+- [x] Tao Te Ching++
+- [x] Live up to your standards
 
 ### 2/12
-- [ ] EO sprint review
-	- [ ] Old Infant call?
+- [x] E8 sprint review
+	- [x] Old Infant call?
 - [ ] Venture++
-- [ ] Tao Te Ching++
-- [ ] Live up to your standards
+- [x] Tao Te Ching++
+- [x] Live up to your standards
 
 ### 3/12
-- [ ] EO minimal work:
+- [ ] E8 minimal work:
 	- [ ] AFK++
 	- [ ] Drain Claude quota (with research)
-	- [ ] New work?
+	- [ ] New work
 - [ ] Venture++
 - [ ] Tao Te Ching++
 - [ ] Live up to your standards
 
 ### 4/12
-- [ ] EO minimal work Opus Low
-	- [ ] New work?
+- [ ] E8 minimal work Opus Low
+	- [ ] New work
 - [ ] Venture++
 - [ ] Tao Te Ching++
 - [ ] Live up to your standards
@@ -331,5 +330,6 @@ EP · Renewal Clock · Duty Ledger · Palmara — dead, ruled 2026-10-08 (R-07).
   - [ ] `next-steps.md`++
   - [ ] Realtime file list & their notes whenever a new CUD action is committed
   - [ ] Enable edit, upload (for `admin`) & delete for (for `master_admin`) in `/admin/reviews` & `/admin/meetings`
+  - [ ] Make the bell notification real time (or fetches every 30s)
 - Runbook:
-  - [ ] Open the USD account & get your debit card (ACB, at lunch)
+  - [ ] Read this page: https://www.facebook.com/groups/613273499637832 for more Upwork-related context

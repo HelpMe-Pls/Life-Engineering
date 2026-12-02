@@ -2,7 +2,7 @@
 
 Dave, codename Old Infant. Full signing authority: HR's number is his number. Short-tempered, fragile ego, cannot be the reason for anything, still codes himself. His mood IS the money. Engineers he name-drops: Michael, Khoa.
 
-Source: Claude's memory files `old-infant-handling`, `edge8-comp-negotiation-aug-2026`, `khoi-negotiation-style-prefs` (copied here 22 Nov 2026). Related vault notes: [[1-1 Playbook]], [[1-1 Bench]], [[dave-is-the-boss]], [[dave-13-oct-three-asks]], [[dave-card9-ask]].
+Source: Claude's memory file `old-infant-handling` (copied here 22 Nov 2026; brought level on 2 Dec 2026, when the pay rules and the line rules were merged into that file). Related vault notes: [[1-1 Playbook]], [[1-1 Bench]], [[dave-is-the-boss]], [[dave-13-oct-three-asks]], [[dave-card9-ask]].
 
 ## Mandate (27 Aug 2026)
 
@@ -31,11 +31,13 @@ Bait = an editorial with no question mark, a verdict word ("not acceptable", "wa
 - **Bait mixed with an order or question** → answer only the order or question, instantly, with a timebox.
 - **Pure bait** → nothing, or one principle line, then deliver.
 - **He states a wrong fact (in front of others)** → never correct him in the thread; fix it in the product, the training or the PR.
+- **You cite a number you can't source** (25 Nov: "like 5 new ppl" from the company chat; 2 were engineers) → his correction is bait: drop it, never defend it. Only sourced numbers go in writing.
 - **He sets a real constraint** (SOW gate, a date) → ride it, never argue it.
 - **The client gates his push** (19 Nov: Nisha asked to see EO Vietnam on the sandbox before production) → ride it as the next step of his plan, never as EO slowing him; give him the date and the screenshots for the board.
 - **"Not sure where the disconnect is"** → never explain; echo his priority ("Agreed, X is the only priority now") and give dates.
 - **Usage or cost question** ("what are you coding that takes so much?") → what it does for the team plus the one big run; never the method, never "my own tasks".
 - **Pressure from above** ("board", "contract in jeopardy") → echo his word ("blocker", "only priority"), never say whose job it is, never argue his premise, timebox a status.
+- **A written review of his own code** (26 Nov, the PR 1373 notes) → findings and status only: no asks, no "left for Dave", never "the cause of" his bug, never explain his data model, never name the tool that wrote it; credit his parts by PR ("which came with PR 1373").
 - **He reassigns you** ("I'm going to move you off X") → yes to the direction, never to a start date in text; in the room tie the start to a date he already owns (the insurance record), one priority his to set, the new bar for "exceptional" in his words in the recap.
 - **A feature or fix with an absurd deadline** ("Let's just fix that right now. Should take 30 minutes") → win the battle: ship the minimal presentable working version inside his window, accept regressions, log each one for Khoi to clean up later, never argue the estimate. Origin, 25 Nov 2026: Khoi told Lauren King the multi-chapter login goes live "this week"; Dave answered "30 minutes", wrote and merged PR 1373 himself in 5 minutes; it broke assume and chapter reads (fixed in PR 1377) and the People card (PR 1379), and Khoi spent the next days on PRs 1385 to 1401 cleaning up.
 - **The hook test:** the urge to explain, prove you were right, or correct him = the trap. Cut those sentences. Never reply within 60 s of reading bait while angry.
@@ -84,7 +86,7 @@ Speaking under pressure is Khoi's weakest skill; spoken lines are read off-scree
 
 ## Pay
 
-**Closed 28 Sep 2026:** 43M gross/month, accepted in the room (Dave: "final offer", on par with the other engineers), from 1 Oct, renewal 10 Oct, no written step. Bonus 34M paid with the 5 Nov payroll. His routes to the next raise: a new contract about a year out, or exceptional work. Both AIO certs (AI Officer + AI Engineer) by 31 Dec are mandatory, a firing condition. Social insurance arrears in the record by end of 2026 per the contract.
+**Closed 28 Sep 2026:** 43M gross/month, accepted in the room (Dave: "final offer", on par with the other engineers), from 1 Oct, renewal 10 Oct, no written step. Bonus 34M paid with the 5 Nov payroll. His routes to the next raise: a new contract about a year out, or exceptional work. Both AIO certs (AI Officer + AI Engineer) by 31 Dec are mandatory, a firing condition. Social insurance arrears: no contract clause (Khoi, 24 Nov 2026). His only promise is on video, Aug 2026, to fix the record in 3 months; still open at end Nov.
 
 **Next raise (target):** at least 25% → floor 54 gross, open 58, ceiling 59.5; ONE number, no steps. Ask when a new EO contract is signed AND the bar is cleared ("exceptional" in his words: app-to-conversion flow live, events rollout, both certs), latest the Oct 2027 renewal. Legs: a market page (no survey source on file yet: an honest gap), the bar in writing, the moment. Answer to "why do you deserve that?": the seat wears three hats (engineering, sprint lead, client-facing); "on par" priced one hat.
 
@@ -94,6 +96,7 @@ Speaking under pressure is Khoi's weakest skill; spoken lines are read off-scree
 - Never invoice past help (the SOW work) in chat; room asset only.
 - Comp is under written NDA ("My comp is under NDA, like everyone's").
 - Titles carry no weight at Edge8; price the job, never a re-title.
+- A bonus he offers → Khoi says he leans toward a raise (a raise shows his commitment, a bonus is contingent) and never turns the bonus down; the size is Dave's call, no number in the room (Khoi, 24 Nov 2026).
 
 ## Known asks on record
 

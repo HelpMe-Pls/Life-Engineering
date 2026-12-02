@@ -27,6 +27,7 @@ EO Global. The rollout tracker lists docs/meetings to every admin account on its
 - A local file path, a ticket number, and `#` before a digit (write "PR 1110").
 - Private data a video frame shows, such as an admin page with email addresses.
 - A private recording. It gets no summary in the clone: ask Khoi where it goes (on 28 Oct a private talk with Dave became a page in Scopes).
+- Edge8's weekly team call (Khoi moved to Edge8's client work on 2 Dec 2026): on Khoi's say-so its summary goes to ~/Documents/Edge8/Meetings, in this page's shape, written for Edge8 readers with only an `Edge8:` attendee line, and the call gets a sprint page in Tickets on the same template. Ask before each such run, since the default stays the clone.
 
 ## Names
 
@@ -35,6 +36,7 @@ Write each name as here. Leave out a name the recording does not make certain, a
 - EO Global: Nisha, who runs the project on EO Global's side. Kyle, who hosts when Nisha is away; the attendee list shows him as KP, which is Khoi's own edit. Israel Canamar. Lauren. Emily, surname unknown. Avery. Dominick, on EO's data side. Stacie Hebdon, listed as Stacie. David Sourbutts, written "Sourbutts". David Stephenson, who owns the payment processing review, never "Stevenson". Sourbutts and Stephenson are two people. EO Global people go by first name in the attendee list.
 - Edge8: Dave is David Hajdu, Edge8's lead on the engagement and a third David. Khôi Lê. Thành Nguyen, always with the accent. Ha Nguyen.
 - Cloud Converge is the vendor that builds Altai's side of the payment trigger. EO Global makes the introduction, and Edge8 never contacts them directly.
+- Edge8 team (2 Dec tiles): Quan, Khoa Doan, Michael Dinh, Viet Ha, Thu Nguyen (Ivins), Ethan Trung Truong. Clients and their people: RentWest (Laura, sales), B-Store (Miles, Sean), Parks Performance, Rival.
 - EO's Growth Team is capitalised.
 - Claire, of EO Global's business team, reviews the HubSpot work with Avery. Her surname was heard once as "Lim" after "I think", so she goes by first name.
 - Mouris and Marie, of EO Global's team, sent the attendee steps and the test plan for the event connector by email (17 Nov). The summary says "EO Global's team" for them unless the call makes the name certain. Marie (Marie Mongeau) reviewed EO Vietnam's sandbox events on 24 Nov; the 25 Nov call named her, so she goes by first name, "Marie of EO Global".
@@ -45,6 +47,7 @@ Write each name as here. Leave out a name the recording does not make certain, a
 
 - Thành: Han, Tom, Tan, Sam, Pan, time, Ty, Todd, Tham, Dan, Tima, Tolana. But "Han" was Ha on 11 Nov, so a frame settles it.
 - Khôi: Khoia. Ha: HA. Nisha: Eisha. Avery: every, able. Dominick: Dominic, Dominique. Stacie: Stacey, Stacy. Marie: Mary. Mouris: Maru, Mario. Sourbutts: Saurabh, Saurbuts, Sour Butts, Sour Buds, David S., David Salbert. Cloud Converge: CC.
+- Edge8 team call: Kwon, Kong, Khoa = Quan or Khoa Doan (a frame settles it); Ivan = Thu; Viha, Vija = Viet Ha; RedWest, RangVis = RentWest; VStore = B-Store; Arrival = Rival; IAO, IO = AIO; eight edges = 8Edges.
 - Hivebrite: Hybrid, Hypebrite, High Fright, high-frived, Highbrite, High Purpose, Halfbrite, Hackbrite, hybride, Hybrite.
 - SLP (spouse or life partner): selfie. ICP (ideal customer profile): ICB. lead status: list status. leads added (a tracker column): list added.
 - OneEO: one EO, 1.EO, 1EO, 1.0, 1.8, Wadio.

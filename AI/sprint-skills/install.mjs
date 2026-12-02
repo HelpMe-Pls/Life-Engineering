@@ -39,6 +39,8 @@ const POCOCK = ['grilling', 'tdd', 'implement', 'pr', 'code-review'];
 const POCOCK_INSTALL = ['claude plugin marketplace add mattpocock/skills', 'claude plugin install mattpocock-skills@mattpocock --scope user'];
 
 // What the settings merge adds when it is missing. It never changes or removes a value that is there.
+// It adds no CLAUDE_CODE_WORKFLOW_SUBAGENT_MODEL: that pin keeps a judge or verify stage of a Workflow off a stronger
+// model. Workflow agents still start on the sub-agent model below. The auto-compact window is 400 thousand tokens.
 const HOOKS = [
   { event: 'PreToolUse', matcher: 'Bash', file: 'no-cd-compound.mjs', extra: {} },
   { event: 'PreToolUse', matcher: 'mcp__claude-in-chrome__.*', file: 'ensure-chrome.mjs', winOnly: true,
@@ -47,12 +49,11 @@ const HOOKS = [
 ];
 const WANT_ENV = {
   CLAUDE_CODE_SUBAGENT_MODEL: 'sonnet',
-  CLAUDE_CODE_WORKFLOW_SUBAGENT_MODEL: 'sonnet',
   CLAUDE_CODE_SUBAGENT_EFFORT: 'medium',
   MAX_MCP_OUTPUT_TOKENS: '12000',
   CLAUDE_CODE_STOP_HOOK_BLOCK_CAP: '5',
 };
-const WANT_TOP = { autoCompactWindow: 200000, bashOutputMaxChars: 16000, workflowSizeGuideline: 'small', askUserQuestionTimeout: '10m' };
+const WANT_TOP = { autoCompactWindow: 400000, bashOutputMaxChars: 16000, workflowSizeGuideline: 'small', askUserQuestionTimeout: '10m' };
 const WANT_DENY = ['Read(**/*.env)', 'Edit(**/*.env)', 'Read(.env*)', 'Read(.dev.vars*)', 'Edit(.env*)', 'Edit(.dev.vars*)'];
 
 const slugOf = (p) => p.replace(/[^A-Za-z0-9]/g, '-');
