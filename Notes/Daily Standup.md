@@ -6,7 +6,7 @@
 # Prompts
 - One-command installer for /sprint-summary-tickets, /sprint-afk-prep and /sprint-review-prep, on any machine, from the vault's root (run it again after every pull): `node AI/sprint-skills/install.mjs`
 - For a coworker on the Claude Code desktop app: send them sprint-skills.zip (made from AI/sprint-skills). They unzip it, pick the unzipped sprint-skills folder under the message box, and paste this as the first message: `Set up the three sprint skills in this folder on my computer. Read README.md here first. If Node 18 or newer is missing, install it for me (on Windows: winget install OpenJS.NodeJS.LTS). Then ask me three things in one question: my name as it shows on the sprint pages, my GitHub login, and the email I use to sign in to HubSpot. Then run install.mjs from this folder with --owner, --github and --email set to my answers. Explain each TODO or FAIL line it prints in plain words, do the ones you can do yourself, and give me short steps for the ones only I can do, such as signing in. When it is done, tell me to quit and reopen the Claude app, and then type /sprint-summary-tickets to try it.`
-- You're allowed to gratuitously write/check/access...
+- /long-vol-consultant I haven't done ANYTHING for this week, so pls UTILIZE your extension to help me make the week count.
 - /wait-what surface the HITL actions from this run so I can make the decision
 - Feel free to fan out as many workflows/subagents as needed to get to the bottom of this
 - It is CRITICAL that you keep the @docs/plans/next-steps.md file MINIMAL and up-to-date and feel free to surface any concerns that require HITL as you go

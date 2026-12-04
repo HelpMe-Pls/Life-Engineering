@@ -18,12 +18,12 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "AI/With Claude Code.md",
+                    "file": "Notes/Daily Standup.md",
                     "mode": "source",
                     "source": false
                   },
                   "icon": "lucide-file",
-                  "title": "With Claude Code"
+                  "title": "Daily Standup"
                 }
               },
               {
@@ -281,14 +281,16 @@
       "canvas:Create new canvas": false
     }
   },
-  "active": "03418aa526fdbc06",
+  "active": "aef28ecae7a82a78",
   "lastOpenFiles": [
+    "Notes/Daily Standup.md",
+    "Notes/Weekly Tasks.md",
+    "Tips & Tools/English vocab.md",
+    "Notes/Weekly Tasks.md.tmp.9820.d224cff8b77f",
     "AI/With Claude Code.md",
+    "Notes/strength-research/protocol.md",
     "AI/sprint-skills/install.mjs.tmp.33684.170e7c83d91a",
     "Notes/nul",
-    "Notes/Weekly Tasks.md",
-    "Notes/strength-research/protocol.md",
-    "Tips & Tools/English vocab.md",
     "Tips & Tools/English grammar.md",
     "AI/sprint-skills/skills/sprint-afk-prep/SKILL.md.tmp.25804.5c40ed144d92",
     "Notes/sedloJjMm",
@@ -297,8 +299,6 @@
     "Notes/sedvMBwlo",
     "Notes/sedhbi9SP",
     "Notes/sedAIOnV5",
-    "Notes/1-1 Move Script.html",
-    "Notes/Daily Standup.md",
     "Notes/Old Infant.md",
     "Notes/Money.md",
     "Notes/day job/claude/memory-global-hubspot/dave-is-the-boss.md",

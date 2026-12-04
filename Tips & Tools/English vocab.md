@@ -894,6 +894,8 @@ wend (v-n): travel, go, move, proceed
 
 itinerant (adj): nomadic, traveling, wandering, migrant, roaming
 
+wayfarer (n): traveler, wanderer, rover, pilgrim, nomad
+
 barring (prep): excepting, aside from, excluding
 
 ==equivocal== <ik-quiv-ocal> (adj): questionable, debatable, ambiguous, suspicious, opaque
@@ -1635,3 +1637,7 @@ anthology (n): a curated collection of poems, short stories, songs, or essays co
 wisp (n): shred, strand, puff, tendril, a delicate physical presence that could easily be swept away by a breeze
 
 Confucianism (n): Nho giáo
+
+viand (n): food supplies, rations, delicacies, cuisine
+
+
